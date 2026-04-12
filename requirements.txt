@@ -1,0 +1,11 @@
+streamlit
+opencv-python-headless
+easyocr
+PyMuPDF
+python-docx
+pandas
+openpyxl
+python-pptx
+transformers
+torch
+SpeechRecognition
